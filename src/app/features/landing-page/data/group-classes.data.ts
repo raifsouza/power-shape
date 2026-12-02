@@ -24,8 +24,7 @@ export const GROUP_CLASSES_DATA: GroupClassItem[] = [
     name: 'Jump',
     description: 'Exercícios de alta energia no mini-trampolim com foco em cardio e resistência.',
     schedules: [
-      { days: 'Segunda e Sexta-feira', time: '20h às 21h' },
-      { days: 'Quarta-feira', time: '08h às 09h' }
+      { days: 'Segunda e Sexta-feira', time: '20h às 21h' }
     ]
   },
   {
@@ -33,7 +32,7 @@ export const GROUP_CLASSES_DATA: GroupClassItem[] = [
     name: 'Ritbox',
     description: 'Combinação de golpes e ritmo musical para intensidade, coordenação e queima calórica.',
     schedules: [
-      { days: 'Quarta-feira', time: '08h30' }
+      { days: 'Quarta-feira', time: '08h30 às 09h30' }
     ]
   }
 ];

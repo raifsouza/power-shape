@@ -26,7 +26,7 @@ export const SITE_CONFIG = {
     { days: 'Sábado', hours: '07:00 às 12:00' },
     { days: 'Sábado', hours: '14:00 às 17:00' },
     { days: 'Domingo', hours: '07:00 às 12:00' },
-    { days: 'Feriados', hours: 'Conulte nossos horários' },
+    { days: 'Feriados', hours: 'Consulte nossos horários' },
   ],
   defaultWhatsappMessage:
     'Olá! Encontrei a Power Shape pelo site e gostaria de informações sobre matrícula, planos e horários.'

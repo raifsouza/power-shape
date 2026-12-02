@@ -37,7 +37,7 @@ import { SITE_CONFIG } from '../../../../core/config/site-config';
 
       <div class="footer-bottom">
         <div class="container">
-          <p>© {{ currentYear }} {{ config.academyName }}. Todos os direitos reservados.</p>
+          <p>© {{ currentYear }} {{ config.academyName }}. Todos os direitos reservados. Desenvolvido por RRSystens</p>
         </div>
       </div>
     </footer>
