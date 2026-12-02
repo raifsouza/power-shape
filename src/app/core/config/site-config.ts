@@ -2,8 +2,8 @@ export const SITE_CONFIG = {
   academyName: 'Power Shape Academia',
   foundedYear: 2022,
   // Substituir pelo número oficial (DDI + DDD + Número, apenas dígitos)
-  whatsappNumber: '559184200319',
-  phoneDisplay: '(91) 98420-0319',
+  whatsappNumber: '559181886499',
+  phoneDisplay: '(91) 981886499',
   instagramUrl: 'https://instagram.com/powershape.oficial',
   instagramHandle: '@powershapeacademia',
   address: {
