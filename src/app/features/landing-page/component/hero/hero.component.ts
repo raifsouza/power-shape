@@ -37,7 +37,7 @@ import { WhatsappService } from '../../../../core/services/whatsapp.service';
       display: flex;
       align-items: center;
       padding-top: 6rem;
-      background-image: url('/images/Fundo.jpg');
+      background-image: url('/images/Fundo.png');
       background-size: cover;
       background-position: center;
       background-color: var(--color-background);
