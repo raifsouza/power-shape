@@ -24,7 +24,7 @@ export const SITE_CONFIG = {
   businessHours: [
     { days: 'Segunda a Sexta', hours: '06:00 às 23:00' },
     { days: 'Sábado', hours: '07:00 às 12:00' },
-    { days: 'Sábado', hours: '14:00 às 17:00' },
+    { days: 'Sábado', hours: '14:00 às 18:00' },
     { days: 'Domingo', hours: '07:00 às 12:00' },
     { days: 'Feriados', hours: 'Consulte nossos horários' },
   ],

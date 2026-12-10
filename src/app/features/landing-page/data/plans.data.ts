@@ -4,7 +4,7 @@ export const PLANS_DATA: Plan[] = [
   {
     id: 'diario',
     name: 'Diária (Esquenta)',
-    price: 'R$ 9,99',
+    price: 'R$ 9,90',
     periodicity: '/dia',
     description: 'Ideal para quem quer treinar avulso ou conhecer nossa estrutura na prática.',
     benefits: [
@@ -18,7 +18,7 @@ export const PLANS_DATA: Plan[] = [
   {
     id: 'mensal',
     name: 'Plano Mensal',
-    price: 'R$ 79,99',
+    price: 'R$ 79,90',
     periodicity: '/mês',
     description: 'Ideal para quem busca flexibilidade sem fidelidade.',
     benefits: [
@@ -46,7 +46,7 @@ export const PLANS_DATA: Plan[] = [
   {
     id: 'trimestral',
     name: 'Plano Trimestral',
-    price: 'R$ 74,99',
+    price: 'R$ 74,90',
     periodicity: '/mês',
     description: 'Compromisso ideal para consolidar sua rotina e resultados.',
     highlighted: true,
