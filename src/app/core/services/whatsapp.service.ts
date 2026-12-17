@@ -10,6 +10,15 @@ export interface ContactFormSubmission {
   message?: string;
 }
 
+export interface JanuaryReservationPayload {
+  fullName: string;
+  phone: string;
+  address: string;
+  age: number | string;
+  goal: string;
+  preferredShift: 'Manhã' | 'Tarde' | 'Noite';
+}
+
 @Injectable({
   providedIn: 'root'
 })
@@ -62,5 +71,20 @@ export class WhatsappService {
     const phone = SITE_CONFIG.whatsappNumber;
     const encoded = encodeURIComponent(message);
     window.open(`${this.baseUrl}/${phone}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+  }
+
+  openJanuaryReservation(data: JanuaryReservationPayload): void {
+    const lines = [
+      'Gostaria de reservar minha vaga para 2027 na *Power Shape Academia* (Turma de Janeiro):',
+      '',
+      `• *Nome completo:* ${data.fullName}`,
+      `• *Telefone/WhatsApp:* ${data.phone}`,
+      `• *Endereço:* ${data.address}`,
+      `• *Idade:* ${data.age} anos`,
+      `• *Objetivo:* ${data.goal}`,
+      `• *Horário de preferência:* ${data.preferredShift}`
+    ];
+
+    this.openUrl(lines.join('\n'));
   }
 }

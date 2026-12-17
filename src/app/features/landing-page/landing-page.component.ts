@@ -13,6 +13,7 @@ import { ContactComponent } from './component/contact/contact.component';
 import { GroupClassesComponent } from './component/group-classes/group-classes.component';
 import { TrialBookingModalComponent } from './component/trial-booking-modal/trial-booking-modal.component';
 import { SeoService } from '../../core/services/seo.service';
+import { JanuaryPromoModalComponent } from './january-promo-modal/january-promo-modal.component';
 @Component({
   selector: 'app-landing-page',
   standalone: true,
@@ -29,7 +30,8 @@ import { SeoService } from '../../core/services/seo.service';
     FooterComponent,
     WhatsappButtonComponent,
     TrialBookingModalComponent,
-    GroupClassesComponent
+    GroupClassesComponent,
+    JanuaryPromoModalComponent
 ],
   template: `
     <app-header></app-header>
@@ -47,6 +49,7 @@ import { SeoService } from '../../core/services/seo.service';
     <app-footer></app-footer>
     <app-whatsapp-button></app-whatsapp-button>
     <app-trial-booking-modal></app-trial-booking-modal>
+    <app-january-promo-modal></app-january-promo-modal>
   `
 })
 export class LandingPageComponent implements OnInit{
